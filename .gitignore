@@ -1,0 +1,15 @@
+/data/
+/weights/
+/runs/
+/cache/
+/logs/
+/results/
+/.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.pt
+*.npy
+*.zip
+/saved_embeddings/

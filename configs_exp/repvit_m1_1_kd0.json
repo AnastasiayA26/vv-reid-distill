@@ -1,0 +1,17 @@
+{
+  "model": "repvit_m1_1",
+  "kd_weight": 0.0,
+  "epochs": 30,
+  "seed": 42,
+  "batch": 32,
+  "P": 8,
+  "K": 4,
+  "lr": 0.0001,
+  "input": 224,
+  "teacher_input": 384,
+  "fixed_views": 4,
+  "batches_per_epoch": 98,
+  "selection": "last epoch, no heldout tuning",
+  "normalization": "ImageNet in Student.forward",
+  "split": "splits/checkpoint53_13.json"
+}

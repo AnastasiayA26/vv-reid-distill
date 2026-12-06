@@ -1,0 +1,18 @@
+{
+  "model": "resnet50",
+  "kd_weight": 0.0,
+  "epochs": 100,
+  "seed": 42,
+  "batch": 32,
+  "P": 8,
+  "K": 4,
+  "lr": 0.0001,
+  "wd": 0.0001,
+  "input": 224,
+  "teacher_input": 384,
+  "fixed_views": 16,
+  "batches_per_epoch": 98,
+  "selection": "last epoch, no heldout tuning",
+  "version": "v2",
+  "split": "splits/checkpoint53_13.json"
+}

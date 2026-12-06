@@ -1,0 +1,4 @@
+{"teacher": {"b1_peak_MB": 2612.77587890625, "b32_peak_MB": 3420.99853515625, "weights_on_gpu_MB": 2567.87353515625, "precision": "teacher: fp32 weights + autocast; students: fp16 weights"}}
+{"repvit": {"b1_peak_MB": 24.240234375, "b32_peak_MB": 127.7861328125, "weights_on_gpu_MB": 15.53515625, "precision": "teacher: fp32 weights + autocast; students: fp16 weights"}}
+{"repvit_reparam": {"b1_peak_MB": 23.9697265625, "b32_peak_MB": 127.5146484375, "weights_on_gpu_MB": 15.2646484375, "precision": "teacher: fp32 weights + autocast; students: fp16 weights"}}
+{"resnet50": {"b1_peak_MB": 58.81884765625, "b32_peak_MB": 238.61572265625, "weights_on_gpu_MB": 49.73876953125, "precision": "teacher: fp32 weights + autocast; students: fp16 weights"}}

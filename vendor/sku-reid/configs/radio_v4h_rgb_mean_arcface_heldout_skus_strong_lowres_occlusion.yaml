@@ -1,0 +1,181 @@
+# RADIO, strong camera augmentations; identity-disjoint ArcFace-style prototype validation.
+seed: 42
+device: auto
+output_dir: runs/radio_v4h_rgb_mean_arcface_heldout_skus_strong_lowres_occlusion
+model:
+  name: cradio_v4_h
+  embedding_dim: 512
+  pretrained: true
+  head: projection
+  mask_pooling: false
+  radio:
+    version: c-radio_v4-h
+    repository: NVlabs/RADIO
+    source: github
+    force_reload: false
+    pooling: mean
+    input_size: 384
+    summary_weight: 0.5
+    background_fill: 0.5
+    mask_black: false
+    head_hidden_dim: 1024
+    head_dropout: 0.1
+data:
+  image_size: 384
+  train_split: all
+  identities_per_batch: 2
+  instances_per_identity: 2
+  workers: 4
+  source_weights:
+    custom: 1.0
+  source_allowlist:
+  - custom
+  require_masked: true
+  preprocessing:
+    mode: letterbox
+    padding_px: 0
+    background: black
+  augmentation:
+    backend: classifier
+    classifier:
+      affine_p: 0.42
+      affine_scale:
+      - 0.94
+      - 1.07
+      autocontrast_p: 0.0
+      blur_p: 0.1
+      brightness:
+      - 1.0
+      - 1.0
+      color_jitter_p: 0.0
+      contrast:
+      - 1.0
+      - 1.0
+      edge_crop_max_fraction: 0.06
+      edge_crop_p: 0.2
+      edge_occlude_max_fraction: 0.09
+      edge_occlude_p: 0.08
+      grayscale_p: 0.0
+      hflip_p: 0.0
+      hue: 0.0
+      impulse_noise_max_fraction: 0.009
+      impulse_noise_p: 0.12
+      jpeg_min_quality: 40
+      jpeg_p: 0.2
+      lowlight_exposure:
+      - 0.48
+      - 1.55
+      lowlight_gamma:
+      - 0.88
+      - 1.25
+      lowlight_p: 0.6
+      lowlight_shadow_p: 0.6
+      lowlight_shadow_strength:
+      - 0.18
+      - 0.6
+      lowres_double_pass_p: 0.16
+      lowres_max_side_px: 220
+      lowres_min_side_px: 48
+      lowres_p: 0.5
+      noise_p: 0.4
+      noise_std: 0.07
+      padding_max_px: 16
+      padding_min_px: 0
+      partial_occlusion_fraction:
+      - 0.15
+      - 0.39
+      partial_occlusion_p: 0.22
+      partial_occlusion_severe_fraction:
+      - 0.44
+      - 0.59
+      partial_occlusion_severe_p: 0.06
+      perspective_p: 0.05
+      perspective_strength: 0.08
+      random_crop_scale:
+      - 0.94
+      - 1.0
+      random_erasing_area:
+      - 0.01
+      - 0.05
+      random_erasing_p: 0.0
+      random_position: 0.15
+      random_resized_crop_p: 0.04
+      rotation_degrees: 6
+      saturation:
+      - 1.0
+      - 1.0
+      sharpness_p: 0.1
+      shear_degrees: 3
+      translate: 0.045
+      vflip_p: 0.0
+      partial_crop_p: 0.08
+      partial_crop_fraction:
+      - 0.17
+      - 0.43
+      partial_crop_severe_p: 0.03
+      partial_crop_severe_fraction:
+      - 0.44
+      - 0.59
+      lowlight_shadow_style: mixed
+      lowlight_shadow_count:
+      - 1
+      - 2
+      lowlight_shadow_softness:
+      - 0.06
+      - 0.18
+      lowlight_shadow_width:
+      - 0.2
+      - 0.55
+      lowlight_highlight_p: 0.22
+      lowlight_highlight_strength:
+      - 0.06
+      - 0.17
+      glare_reduction_p: 0.16
+      glare_reduction_strength:
+      - 0.4
+      - 0.7
+      glare_reduction_brightness_threshold: 0.94
+      glare_reduction_local_contrast: 0.16
+      glare_reduction_max_fraction: 0.025
+      glare_reduction_filter_size: 9
+      interior_occlusion_p: 0.27
+      interior_occlusion_fraction:
+      - 0.04
+      - 0.12
+      interior_occlusion_count:
+      - 1
+      - 2
+  mean:
+  - 0.0
+  - 0.0
+  - 0.0
+  std:
+  - 1.0
+  - 1.0
+  - 1.0
+  root: data/cutouts
+  val_split: val
+  val_fraction: 0.2
+  val_seed: 42
+  eval_batch_size: 2
+  val_split_unit: sku
+  val_support_images: 5
+loss:
+  type: arcface
+  arcface_only: true
+  arcface_scale: 32.0
+  arcface_margin: 0.3
+  supcon_weight: 0.0
+  classifier:
+    enabled: false
+train:
+  epochs: 20
+  lr: 0.0002
+  min_lr: 1.0e-06
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  amp: true
+  early_stopping_patience: 0
+  monitor: val_episodic_arcface
+  validation_enabled: true
+  validation_mode: episodic_arcface_loss
