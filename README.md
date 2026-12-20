@@ -46,11 +46,11 @@ flowchart LR
     K -->|"Вес λ"| L["Суммарная ошибка"]
     A --> L
     L -.->|"Обновление весов"| S
-    classDef base fill:#ffffff,stroke:#9ca3af,color:#18181b
-    classDef main fill:#eff6ff,stroke:#2563eb,color:#1d4ed8
+    classDef base fill:#E8F3FF,stroke:#B7D1E9,color:#000000
+    classDef main fill:#A4C9F0,stroke:#6E8BA7,color:#000000
     class X,T,K,A,Y,L base
     class S main
-    linkStyle default stroke:#71717a,color:#27272a
+    linkStyle default stroke:#6E8BA7,color:#000000
 ```
 
 ArcFace учит отличать товары друг от друга. Второе слагаемое сближает векторы ученика и учителя. Для каждой архитектуры я обучила контрольную модель с λ = 0 и повторила обучение с λ = 1 и 10 на тех же трёх сидах. Получилось 27 запусков по 100 эпох.

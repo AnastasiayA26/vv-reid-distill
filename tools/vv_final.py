@@ -66,11 +66,11 @@ def table(head, rows, accent=0):
 STYLE = """
 :root {
     color-scheme: light;
-    --ink: #18181b;
-    --text: #303036;
-    --muted: #5c5c65;
-    --line: #e4e4e7;
-    --accent: #1d4ed8;
+    --ink: #000000;
+    --text: #111111;
+    --muted: #454c56;
+    --line: #B7D1E9;
+    --accent: #124F80;
 }
 * { box-sizing: border-box }
 html { scroll-padding-top: 24px }
@@ -80,7 +80,7 @@ body {
     padding: 0 36px 80px;
     background: white;
     color: var(--text);
-    font: 17px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    font: 17px/1.58 Arial, Helvetica, sans-serif;
     -webkit-font-smoothing: antialiased;
 }
 header { padding: 54px 0 0 }
@@ -98,10 +98,11 @@ nav { display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 16px 0; margin-top
 table { width: 100%; border-collapse: separate; border-spacing: 0; line-height: 1.4; font-size: 15px; font-variant-numeric: tabular-nums }
 th, td { padding: 10px 12px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap }
 th:first-child, td:first-child { text-align: left; padding-left: 8px }
-th { background: #f7f7f8; color: #494950; font-size: 14px; font-weight: 600; vertical-align: bottom }
+th { background: #A4C9F0; color: #000000; font-size: 14px; font-weight: 600; vertical-align: bottom }
 td { background: white }
-td.primary { color: var(--accent); font-weight: 600 }
-tr:hover td { background: #f5f8ff }
+tbody tr:nth-child(even) td { background: #E8F3FF }
+td.primary { color: var(--ink); font-weight: 650 }
+tr:hover td { background: #D4E9FF }
 .scroll { overflow-x: auto; margin: 20px 0 14px }
 .chart { margin: 22px 0 12px; overflow-x: auto }
 .chart svg { display: block; width: 100%; height: auto; min-width: 725px }
@@ -110,7 +111,7 @@ details { margin: 1.2em 0 }
 summary { font-weight: 560; color: var(--accent); cursor: pointer }
 form { display: flex; flex-wrap: wrap; gap: 12px 20px; margin: 16px 0 10px }
 label { display: grid; gap: 5px; font-size: 14px; color: var(--muted); width: min(320px,100%) }
-input, select { font: inherit; font-size: 16px; width: 100%; padding: 9px 10px; border: 1px solid #d4d4d8; border-radius: 6px; background: white; color: var(--ink) }
+input, select { font: inherit; font-size: 16px; width: 100%; padding: 9px 10px; border: 1px solid #B7D1E9; border-radius: 6px; background: white; color: var(--ink) }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
 code { font-size: .92em; overflow-wrap: anywhere }
 @media (max-width: 720px) {

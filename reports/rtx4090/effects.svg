@@ -2,76 +2,80 @@
   <title>Эффект дистилляции относительно обучения только с ArcFace</title>
   <desc>Изменение Recall@1 в процентных пунктах и 95% интервалы по товарам.</desc>
   <rect width="1060" height="433" fill="#ffffff" />
+  <rect x="18" y="84" width="1024" height="42" fill="#A4C9F0" />
+  <rect x="181" y="169" width="861" height="43" fill="#E8F3FF" />
+  <rect x="181" y="255" width="861" height="43" fill="#E8F3FF" />
+  <rect x="181" y="341" width="861" height="43" fill="#E8F3FF" />
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="26" y="38" font-weight="bold" fill="#18181b" font-size="25" text-anchor="start">Влияние дистилляции на Recall@1</text>
-    <text x="26" y="68" font-weight="normal" fill="#52525b" font-size="18" text-anchor="start">Точка показывает среднее по трём запускам. Линия — 95% интервал по товарам.</text>
-    <text x="26" y="111" font-weight="bold" fill="#52525b" font-size="17" text-anchor="start">Модель</text>
-    <text x="211" y="111" font-weight="bold" fill="#52525b" font-size="17" text-anchor="start">λ</text>
-    <text x="282" y="111" font-weight="bold" fill="#52525b" font-size="17" text-anchor="start">Изменение, п.п.</text>
-    <text x="795" y="111" font-weight="bold" fill="#52525b" font-size="17" text-anchor="start">Среднее</text>
-    <text x="906" y="111" font-weight="bold" fill="#52525b" font-size="17" text-anchor="start">95% интервал</text>
-    <line x1="25" y1="126" x2="1034" y2="126" stroke="#e4e4e7" stroke-width="1" />
-    <line x1="25" y1="212" x2="1034" y2="212" stroke="#e4e4e7" stroke-width="1" />
-    <line x1="25" y1="298" x2="1034" y2="298" stroke="#e4e4e7" stroke-width="1" />
-    <line x1="25" y1="384" x2="1034" y2="384" stroke="#e4e4e7" stroke-width="1" />
-    <line x1="331" y1="126" x2="331" y2="384" stroke="#ededf0" stroke-width="1" />
-    <text x="331" y="412" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">−6</text>
-    <line x1="405" y1="126" x2="405" y2="384" stroke="#ededf0" stroke-width="1" />
-    <text x="405" y="412" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">−4</text>
-    <line x1="479" y1="126" x2="479" y2="384" stroke="#ededf0" stroke-width="1" />
-    <text x="479" y="412" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">−2</text>
-    <line x1="553" y1="126" x2="553" y2="384" stroke="#a1a1aa" stroke-width="2" />
-    <text x="553" y="412" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">0</text>
-    <line x1="627" y1="126" x2="627" y2="384" stroke="#ededf0" stroke-width="1" />
-    <text x="627" y="412" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">2</text>
-    <line x1="701" y1="126" x2="701" y2="384" stroke="#ededf0" stroke-width="1" />
-    <text x="701" y="412" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">4</text>
-    <line x1="775" y1="126" x2="775" y2="384" stroke="#ededf0" stroke-width="1" />
-    <text x="775" y="412" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">6</text>
-    <text x="26" y="175" font-weight="bold" fill="#18181b" font-size="20" text-anchor="start">RepViT-M1.1</text>
-    <text x="216" y="154" font-weight="bold" fill="#1d4ed8" font-size="18" text-anchor="middle">1</text>
-    <line x1="531.29" y1="148" x2="710.96" y2="148" stroke="#1d4ed8" stroke-width="3" />
-    <line x1="531.29" y1="142" x2="531.29" y2="154" stroke="#1d4ed8" stroke-width="2" />
-    <line x1="710.96" y1="142" x2="710.96" y2="154" stroke="#1d4ed8" stroke-width="2" />
-    <circle cx="618.57" cy="148" r="7" fill="#1d4ed8" stroke="white" stroke-width="1.5" />
-    <text x="833" y="154" font-weight="bold" fill="#1d4ed8" font-size="19" text-anchor="middle">+1,77</text>
-    <text x="966" y="154" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">[−0,59  …  +4,27]</text>
-    <text x="216" y="197" font-weight="bold" fill="#52525b" font-size="18" text-anchor="middle">10</text>
-    <line x1="490.03" y1="191" x2="742.49" y2="191" stroke="#52525b" stroke-width="3" />
-    <line x1="490.03" y1="185" x2="490.03" y2="197" stroke="#52525b" stroke-width="2" />
-    <line x1="742.49" y1="185" x2="742.49" y2="197" stroke="#52525b" stroke-width="2" />
-    <circle cx="615.93" cy="191" r="7" fill="#52525b" stroke="white" stroke-width="1.5" />
-    <text x="833" y="197" font-weight="bold" fill="#52525b" font-size="19" text-anchor="middle">+1,70</text>
-    <text x="966" y="197" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">[−1,70  …  +5,12]</text>
-    <text x="26" y="261" font-weight="bold" fill="#18181b" font-size="20" text-anchor="start">ResNet-50</text>
-    <text x="216" y="240" font-weight="bold" fill="#1d4ed8" font-size="18" text-anchor="middle">1</text>
-    <line x1="500.37" y1="234" x2="636.42" y2="234" stroke="#1d4ed8" stroke-width="3" />
-    <line x1="500.37" y1="228" x2="500.37" y2="240" stroke="#1d4ed8" stroke-width="2" />
-    <line x1="636.42" y1="228" x2="636.42" y2="240" stroke="#1d4ed8" stroke-width="2" />
-    <circle cx="567.57" cy="234" r="7" fill="#1d4ed8" stroke="white" stroke-width="1.5" />
-    <text x="833" y="240" font-weight="bold" fill="#1d4ed8" font-size="19" text-anchor="middle">+0,39</text>
-    <text x="966" y="240" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">[−1,42  …  +2,25]</text>
-    <text x="216" y="283" font-weight="bold" fill="#52525b" font-size="18" text-anchor="middle">10</text>
-    <line x1="295.72" y1="277" x2="494.77" y2="277" stroke="#52525b" stroke-width="3" />
-    <line x1="295.72" y1="271" x2="295.72" y2="283" stroke="#52525b" stroke-width="2" />
-    <line x1="494.77" y1="271" x2="494.77" y2="283" stroke="#52525b" stroke-width="2" />
-    <circle cx="398.01" cy="277" r="7" fill="#52525b" stroke="white" stroke-width="1.5" />
-    <text x="833" y="283" font-weight="bold" fill="#52525b" font-size="19" text-anchor="middle">−4,19</text>
-    <text x="966" y="283" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">[−6,95  …  −1,57]</text>
-    <text x="26" y="347" font-weight="bold" fill="#18181b" font-size="20" text-anchor="start">ConvNeXt-Tiny</text>
-    <text x="216" y="326" font-weight="bold" fill="#1d4ed8" font-size="18" text-anchor="middle">1</text>
-    <line x1="466.81" y1="320" x2="648.19" y2="320" stroke="#1d4ed8" stroke-width="3" />
-    <line x1="466.81" y1="314" x2="466.81" y2="326" stroke="#1d4ed8" stroke-width="2" />
-    <line x1="648.19" y1="314" x2="648.19" y2="326" stroke="#1d4ed8" stroke-width="2" />
-    <circle cx="555.65" cy="320" r="7" fill="#1d4ed8" stroke="white" stroke-width="1.5" />
-    <text x="833" y="326" font-weight="bold" fill="#1d4ed8" font-size="19" text-anchor="middle">+0,07</text>
-    <text x="966" y="326" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">[−2,33  …  +2,57]</text>
-    <text x="216" y="369" font-weight="bold" fill="#52525b" font-size="18" text-anchor="middle">10</text>
-    <line x1="442.34" y1="363" x2="662.07" y2="363" stroke="#52525b" stroke-width="3" />
-    <line x1="442.34" y1="357" x2="442.34" y2="369" stroke="#52525b" stroke-width="2" />
-    <line x1="662.07" y1="357" x2="662.07" y2="369" stroke="#52525b" stroke-width="2" />
-    <circle cx="553.66" cy="363" r="7" fill="#52525b" stroke="white" stroke-width="1.5" />
-    <text x="833" y="369" font-weight="bold" fill="#52525b" font-size="19" text-anchor="middle">+0,02</text>
-    <text x="966" y="369" font-weight="normal" fill="#52525b" font-size="17" text-anchor="middle">[−2,99  …  +2,95]</text>
+    <text x="26" y="38" font-weight="bold" fill="#000000" font-size="25" text-anchor="start">Влияние дистилляции на Recall@1</text>
+    <text x="26" y="68" font-weight="normal" fill="#343B43" font-size="18" text-anchor="start">Точка показывает среднее по трём запускам. Линия — 95% интервал по товарам.</text>
+    <text x="26" y="111" font-weight="bold" fill="#000000" font-size="17" text-anchor="start">Модель</text>
+    <text x="211" y="111" font-weight="bold" fill="#000000" font-size="17" text-anchor="start">λ</text>
+    <text x="282" y="111" font-weight="bold" fill="#000000" font-size="17" text-anchor="start">Изменение, п.п.</text>
+    <text x="795" y="111" font-weight="bold" fill="#000000" font-size="17" text-anchor="start">Среднее</text>
+    <text x="906" y="111" font-weight="bold" fill="#000000" font-size="17" text-anchor="start">95% интервал</text>
+    <line x1="25" y1="126" x2="1034" y2="126" stroke="#B7D1E9" stroke-width="1" />
+    <line x1="25" y1="212" x2="1034" y2="212" stroke="#B7D1E9" stroke-width="1" />
+    <line x1="25" y1="298" x2="1034" y2="298" stroke="#B7D1E9" stroke-width="1" />
+    <line x1="25" y1="384" x2="1034" y2="384" stroke="#B7D1E9" stroke-width="1" />
+    <line x1="331" y1="126" x2="331" y2="384" stroke="#DEEAF6" stroke-width="1" />
+    <text x="331" y="412" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">−6</text>
+    <line x1="405" y1="126" x2="405" y2="384" stroke="#DEEAF6" stroke-width="1" />
+    <text x="405" y="412" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">−4</text>
+    <line x1="479" y1="126" x2="479" y2="384" stroke="#DEEAF6" stroke-width="1" />
+    <text x="479" y="412" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">−2</text>
+    <line x1="553" y1="126" x2="553" y2="384" stroke="#6E8BA7" stroke-width="2" />
+    <text x="553" y="412" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">0</text>
+    <line x1="627" y1="126" x2="627" y2="384" stroke="#DEEAF6" stroke-width="1" />
+    <text x="627" y="412" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">2</text>
+    <line x1="701" y1="126" x2="701" y2="384" stroke="#DEEAF6" stroke-width="1" />
+    <text x="701" y="412" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">4</text>
+    <line x1="775" y1="126" x2="775" y2="384" stroke="#DEEAF6" stroke-width="1" />
+    <text x="775" y="412" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">6</text>
+    <text x="26" y="175" font-weight="bold" fill="#000000" font-size="20" text-anchor="start">RepViT-M1.1</text>
+    <text x="216" y="154" font-weight="bold" fill="#124F80" font-size="18" text-anchor="middle">1</text>
+    <line x1="531.29" y1="148" x2="710.96" y2="148" stroke="#124F80" stroke-width="3" />
+    <line x1="531.29" y1="142" x2="531.29" y2="154" stroke="#124F80" stroke-width="2" />
+    <line x1="710.96" y1="142" x2="710.96" y2="154" stroke="#124F80" stroke-width="2" />
+    <circle cx="618.57" cy="148" r="7" fill="#124F80" stroke="white" stroke-width="1.5" />
+    <text x="833" y="154" font-weight="bold" fill="#124F80" font-size="19" text-anchor="middle">+1,77</text>
+    <text x="966" y="154" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">[−0,59  …  +4,27]</text>
+    <text x="216" y="197" font-weight="bold" fill="#343B43" font-size="18" text-anchor="middle">10</text>
+    <line x1="490.03" y1="191" x2="742.49" y2="191" stroke="#343B43" stroke-width="3" />
+    <line x1="490.03" y1="185" x2="490.03" y2="197" stroke="#343B43" stroke-width="2" />
+    <line x1="742.49" y1="185" x2="742.49" y2="197" stroke="#343B43" stroke-width="2" />
+    <circle cx="615.93" cy="191" r="7" fill="#343B43" stroke="white" stroke-width="1.5" />
+    <text x="833" y="197" font-weight="bold" fill="#343B43" font-size="19" text-anchor="middle">+1,70</text>
+    <text x="966" y="197" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">[−1,70  …  +5,12]</text>
+    <text x="26" y="261" font-weight="bold" fill="#000000" font-size="20" text-anchor="start">ResNet-50</text>
+    <text x="216" y="240" font-weight="bold" fill="#124F80" font-size="18" text-anchor="middle">1</text>
+    <line x1="500.37" y1="234" x2="636.42" y2="234" stroke="#124F80" stroke-width="3" />
+    <line x1="500.37" y1="228" x2="500.37" y2="240" stroke="#124F80" stroke-width="2" />
+    <line x1="636.42" y1="228" x2="636.42" y2="240" stroke="#124F80" stroke-width="2" />
+    <circle cx="567.57" cy="234" r="7" fill="#124F80" stroke="white" stroke-width="1.5" />
+    <text x="833" y="240" font-weight="bold" fill="#124F80" font-size="19" text-anchor="middle">+0,39</text>
+    <text x="966" y="240" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">[−1,42  …  +2,25]</text>
+    <text x="216" y="283" font-weight="bold" fill="#343B43" font-size="18" text-anchor="middle">10</text>
+    <line x1="295.72" y1="277" x2="494.77" y2="277" stroke="#343B43" stroke-width="3" />
+    <line x1="295.72" y1="271" x2="295.72" y2="283" stroke="#343B43" stroke-width="2" />
+    <line x1="494.77" y1="271" x2="494.77" y2="283" stroke="#343B43" stroke-width="2" />
+    <circle cx="398.01" cy="277" r="7" fill="#343B43" stroke="white" stroke-width="1.5" />
+    <text x="833" y="283" font-weight="bold" fill="#343B43" font-size="19" text-anchor="middle">−4,19</text>
+    <text x="966" y="283" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">[−6,95  …  −1,57]</text>
+    <text x="26" y="347" font-weight="bold" fill="#000000" font-size="20" text-anchor="start">ConvNeXt-Tiny</text>
+    <text x="216" y="326" font-weight="bold" fill="#124F80" font-size="18" text-anchor="middle">1</text>
+    <line x1="466.81" y1="320" x2="648.19" y2="320" stroke="#124F80" stroke-width="3" />
+    <line x1="466.81" y1="314" x2="466.81" y2="326" stroke="#124F80" stroke-width="2" />
+    <line x1="648.19" y1="314" x2="648.19" y2="326" stroke="#124F80" stroke-width="2" />
+    <circle cx="555.65" cy="320" r="7" fill="#124F80" stroke="white" stroke-width="1.5" />
+    <text x="833" y="326" font-weight="bold" fill="#124F80" font-size="19" text-anchor="middle">+0,07</text>
+    <text x="966" y="326" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">[−2,33  …  +2,57]</text>
+    <text x="216" y="369" font-weight="bold" fill="#343B43" font-size="18" text-anchor="middle">10</text>
+    <line x1="442.34" y1="363" x2="662.07" y2="363" stroke="#343B43" stroke-width="3" />
+    <line x1="442.34" y1="357" x2="442.34" y2="369" stroke="#343B43" stroke-width="2" />
+    <line x1="662.07" y1="357" x2="662.07" y2="369" stroke="#343B43" stroke-width="2" />
+    <circle cx="553.66" cy="363" r="7" fill="#343B43" stroke="white" stroke-width="1.5" />
+    <text x="833" y="369" font-weight="bold" fill="#343B43" font-size="19" text-anchor="middle">+0,02</text>
+    <text x="966" y="369" font-weight="normal" fill="#343B43" font-size="17" text-anchor="middle">[−2,99  …  +2,95]</text>
   </g>
 </svg>

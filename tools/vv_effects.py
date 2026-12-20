@@ -29,8 +29,15 @@ def render():
         svg, "desc"
     ).text = "Изменение Recall@1 в процентных пунктах и 95% интервалы по товарам."
     ET.SubElement(svg, "rect", width="1060", height="433", fill="#ffffff")
+    ET.SubElement(
+        svg, "rect", x="18", y="84", width="1024", height="42", fill="#A4C9F0"
+    )
+    for pos in (169, 255, 341):
+        ET.SubElement(
+            svg, "rect", x="181", y=str(pos), width="861", height="43", fill="#E8F3FF"
+        )
     g = ET.SubElement(svg, "g", {"font-family": "Arial, Helvetica, sans-serif"})
-    ink, gray = "#18181b", "#52525b"
+    ink, gray = "#000000", "#343B43"
 
     def label(x, y, text, size=18, color=ink, bold=False, anchor="start"):
         ET.SubElement(
@@ -76,16 +83,16 @@ def render():
         (795, "Среднее"),
         (906, "95% интервал"),
     ]:
-        label(x0, 111, text, 17, gray, bold=True)
+        label(x0, 111, text, 17, ink, bold=True)
     for y in (126, 212, 298, 384):
-        line(25, y, 1034, y, "#e4e4e7")
+        line(25, y, 1034, y, "#B7D1E9")
     for tick in range(-6, 7, 2):
         line(
             x(tick),
             126,
             x(tick),
             384,
-            "#a1a1aa" if not tick else "#ededf0",
+            "#6E8BA7" if not tick else "#DEEAF6",
             2 if not tick else 1,
         )
         label(x(tick), 412, str(tick).replace("-", "−"), 17, gray, anchor="middle")
@@ -95,7 +102,7 @@ def render():
             for f in ("delta_pp", "paired_class_lo_pp", "paired_class_hi_pp")
         )
         y = 148 + 43 * i
-        color = "#1d4ed8" if row["kd"] == "1" else "#52525b"
+        color = "#124F80" if row["kd"] == "1" else "#343B43"
         if i % 2 == 0:
             label(26, y + 27, row["model"], 20, bold=True)
         label(216, y + 6, row["kd"], 18, color, True, "middle")
