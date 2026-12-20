@@ -13,6 +13,7 @@ __pycache__/
 *.npy
 *.zip
 /saved_embeddings/
+/reports/analysis/errors_*.png
 *.pth
 *.ckpt
 *.safetensors
