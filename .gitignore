@@ -13,3 +13,10 @@ __pycache__/
 *.npy
 *.zip
 /saved_embeddings/
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.npz
+.env*
+.ruff_cache/

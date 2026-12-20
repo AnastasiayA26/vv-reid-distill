@@ -1,0 +1,23 @@
+{
+  "dataset_archive": {
+    "name": "all_stage5_cutouts.zip",
+    "sha256": "1fcabcb4d0f84ba59c7957a8ca6aced72ce773b5c3fcfeb52c224ca9de3873ba",
+    "images": 6423,
+    "classes": 107
+  },
+  "weights": {
+    "runs/repvit_m1_1_kd0/inference.pt": "64b69f3b2290281bea836ac55350333d99766f8865fa23ea7fec3d992ef644b6",
+    "runs/repvit_m1_1_kd1/inference.pt": "41619a328fa89741ec71163b62c02504a835961f4497d6eec32f8f5ce6c766b4",
+    "runs/repvit_m1_1_kd10/inference.pt": "6bfc823cbce13c0bc88d58b9279f3bcfbb4ef7baf0456e0e9a6e964657001c07",
+    "runs/resnet50_kd0/inference.pt": "28aa34243dc8fb0d8d3c2ff4b78c710486b8da9d12715a6405f4a48b100c1add",
+    "runs/resnet50_kd1/inference.pt": "9179190c8d90955ccd59be3a0bf94f8830c09d475d7a96a73c45f5a16129d963",
+    "runs/resnet50_kd10/inference.pt": "4625b6c82ff9203a3ba9e0c25c63b85585e83300bae029d99bd449f2927edf6f",
+    "runs/v2_repvit_m1_1_kd0/inference.pt": "c2c83d2aea0dd23c31c570db5cdfeeefde51d23334fb181d86178c81c1750df4",
+    "runs/v2_repvit_m1_1_kd1/inference.pt": "cbe9f3d829872675fc2ea548634343ea7d4b9cd9b9e3c84f39996f4087b1ab85",
+    "runs/v2_repvit_m1_1_kd10/inference.pt": "4dde8797a40fec4b507916e9ed00f5cbadb78f3f74b35908af851140bb8321dc",
+    "runs/v2_resnet50_kd0/inference.pt": "8ffeb7e555e352b31155f76832dc00d9fb240588c61cc915d008ba5d86b87f3e",
+    "runs/v2_resnet50_kd1/inference.pt": "157b0ee3c90f9550cfb124644947ccbb3f1c0439d06fd39c63d96f0337d0bef8",
+    "runs/v2_resnet50_kd10/inference.pt": "c6161317aa9a494056eabb5acd501c6d1333ba8699f5e1eaf6c03c6b672d18d4",
+    "weights/radio_reid.pt": "e5bbe67ab2f585dbe3dc36b6d743641d099de2d18b591cdfb1860f73f967158e"
+  }
+}

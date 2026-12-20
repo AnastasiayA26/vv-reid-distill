@@ -1,4 +1,4 @@
-"""Standalone, resumable ReID distillation. No OpenAI/agent dependency."""
+"""Training and data preparation for product image retrieval."""
 import argparse, collections, csv, hashlib, json, os, random, sys, time
 from pathlib import Path
 import numpy as np
@@ -43,7 +43,7 @@ def prepare():
     assert set(train+held)<=set(folders), 'Checkpoint classes missing in dataset'
     extra = sorted(set(folders)-set(train+held))
     split = dict(seed=42, train=train, heldout=held, extra_unused=extra,
-        source='checkpoint metadata; user explicitly approved 53/13 over remembered alphabetical57')
+        source='Class split stored in the teacher checkpoint')
     save_json(ROOT/'splits/checkpoint53_13.json', split)
     # Verify every source image on CPU before scheduling GPU workloads.
     counts=collections.Counter(); hashes={}; cross=[]; modes=collections.Counter()
